@@ -74,8 +74,7 @@ python hand_points.py
 
 ## What I learned
 
-[Write this in your own words: what surprised you, what broke, how you fixed it.]
-
+The trickiest part wasn't the model—it was dealing with camera frame-rate mismatches causing jerky motion, and keeping gesture detection smooth when hands cross or occlude. 
 ## Credits
 
 - [MediaPipe Hand Landmarker](https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker) for the pretrained hand model.
